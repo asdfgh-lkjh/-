@@ -1,0 +1,19 @@
+{
+  "name": "train",
+  "seed": 1001,
+  "n_requested": 20000,
+  "n_kept": 20000,
+  "per_unit": 500,
+  "m": 1024,
+  "tau_max": 40.0,
+  "batch": 16,
+  "secs": 678.13,
+  "space": {
+    "amp_min": 0.5,
+    "amp_max": 2.0,
+    "chirp_min": -0.5,
+    "chirp_max": 0.5,
+    "xi_min": 0.5,
+    "xi_max": 4.0
+  }
+}

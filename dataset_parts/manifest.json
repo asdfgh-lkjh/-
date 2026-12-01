@@ -1,0 +1,9 @@
+{
+  "file": "train.npz",
+  "sha256": "fc2a2b4684106ed4de076cf6420e8526e427ee1bc81616be8f146d215841d45e",
+  "parts": [
+    "train.npz.part001",
+    "train.npz.part002",
+    "train.npz.part003"
+  ]
+}

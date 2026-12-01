@@ -1,0 +1,25 @@
+{
+  "python": "3.9.12 (tags/v3.9.12:b28265d, Mar 23 2022, 23:52:46) [MSC v.1929 64 bit (AMD64)]",
+  "torch": "2.5.1+cpu",
+  "numpy": "1.26.4",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "cpu": "AMD Ryzen 5 5600H",
+  "threads": 2,
+  "device": "CPU",
+  "seed_policy": "train seeds 0,1,2; new tests 7101-7105; inverse 7200",
+  "k": 64,
+  "bounds": [
+    [
+      0.5,
+      2.0
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      0.5,
+      4.0
+    ]
+  ]
+}

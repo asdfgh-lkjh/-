@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "pages": 6,
+  "composite_figures": 6,
+  "figure_panels": 17,
+  "inverse_runs": 360,
+  "compression_designs": 6,
+  "perturbations": 192,
+  "old_files_unchanged": 29,
+  "course_coverage": {
+    "1_research_question_and_value": "page 1 section 1",
+    "2_data_environment_and_source": "page 1 section 2",
+    "3_method_and_selection_reason": "page 2 section 3",
+    "4_design_and_concrete_implementation": "page 2 section 4",
+    "5_validation_and_results": "pages 3-5 section 5",
+    "6_strengths_limits_improvements": "page 6 section 6",
+    "sources_and_AI_disclosure": "page 6"
+  },
+  "pending_user_fields": [
+    "name",
+    "student_id",
+    "GitHub",
+    "rename PDF to student_id-name.pdf before submission"
+  ],
+  "sha256": {
+    "深度学习课程设计_定稿版.docx": "2888371239e4440969826d3f74f0fb49551f2f9fadc60230020a2eec513524d1",
+    "深度学习课程设计_定稿版.pdf": "b21723596829b379cc2300e34031cdbdd67570c51b798f7cb6e21e7a73d82e23",
+    "升级研究\\src\\v4_audit.py": "928ce3daf8cffa625cd9f3e65975ea9fe87b51154509c60e2d8a929e6f2c091d",
+    "升级研究\\src\\v4_flow.py": "57073c263c21fc5e363c5ff924ee37ef0d4ca9af8f7088a2ef05b39b5be8b087",
+    "升级研究\\src\\v4_forward.py": "b9a610fddd1d9058358e8d562431cc4440d506eb6cfa233646cba2b517980553",
+    "升级研究\\src\\v4_render.py": "787128284ad2668df8086e07984a5f39bf766b109791833feec1bd342799ef1b",
+    "升级研究\\src\\v4_report.py": "3e513351111b4a50030eb27077bc4c5c6237fe257f734967e6bba68abf90f8af",
+    "升级研究\\results\\v3_inverse.json": "83a4b3f9cc7b9ef9da27faa546363951dfc66bcf84d31a67f86791510542c3ca",
+    "升级研究\\results\\v3_inverse_physical_single.json": "b374e29c181bad9692906b9b51c09ffcfbd9ead306fc32bf0722699ea754f874",
+    "升级研究\\results\\v3_compression.json": "d7e5364ace52f577cf102e6c016c34ad69c910b8212f17bb68ceb5669ad93ecf",
+    "升级研究\\results\\v3_analysis.json": "e492be2f1bda57ed0aec18d83fe40ce9fbe38e29de693b2092f993b0b5c588e5"
+  }
+}

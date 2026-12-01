@@ -1,0 +1,19 @@
+{
+  "name": "val",
+  "seed": 2002,
+  "n_requested": 2000,
+  "n_kept": 2000,
+  "per_unit": 500,
+  "m": 1024,
+  "tau_max": 40.0,
+  "batch": 16,
+  "secs": 62.85,
+  "space": {
+    "amp_min": 0.5,
+    "amp_max": 2.0,
+    "chirp_min": -0.5,
+    "chirp_max": 0.5,
+    "xi_min": 0.5,
+    "xi_max": 4.0
+  }
+}

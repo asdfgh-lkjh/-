@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="503.208pt" height="149.4pt" viewBox="0 0 503.208 149.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T14:08:05.097512</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 149.4 
+L 503.208 149.4 
+L 503.208 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.331512 55.73952 
+L 116.795592 55.73952 
+Q 122.764968 55.73952 122.764968 54.01584 
+L 122.764968 21.40956 
+Q 122.764968 19.68588 116.795592 19.68588 
+L 12.331512 19.68588 
+Q 6.362136 19.68588 6.362136 21.40956 
+L 6.362136 54.01584 
+Q 6.362136 55.73952 12.331512 55.73952 
+z
+" clip-path="url(#p3e2beb6b6d)" style="fill: #f5f8fa; stroke: #1b3652; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 136.693512 55.73952 
+L 241.157592 55.73952 
+Q 247.126968 55.73952 247.126968 54.01584 
+L 247.126968 21.40956 
+Q 247.126968 19.68588 241.157592 19.68588 
+L 136.693512 19.68588 
+Q 130.724136 19.68588 130.724136 21.40956 
+L 130.724136 54.01584 
+Q 130.724136 55.73952 136.693512 55.73952 
+z
+" clip-path="url(#p3e2beb6b6d)" style="fill: #f5f8fa; stroke: #1b3652; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 261.055512 55.73952 
+L 365.519592 55.73952 
+Q 371.488968 55.73952 371.488968 54.01584 
+L 371.488968 21.40956 
+Q 371.488968 19.68588 365.519592 19.68588 
+L 261.055512 19.68588 
+Q 255.086136 19.68588 255.086136 21.40956 
+L 255.086136 54.01584 
+Q 255.086136 55.73952 261.055512 55.73952 
+z
+" clip-path="url(#p3e2beb6b6d)" style="fill: #f5f8fa; stroke: #1b3652; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 385.417512 55.73952 
+L 489.881592 55.73952 
+Q 495.850968 55.73952 495.850968 54.01584 
+L 495.850968 21.40956 
+Q 495.850968 19.68588 489.881592 19.68588 
+L 385.417512 19.68588 
+Q 379.448136 19.68588 379.448136 21.40956 
+L 379.448136 54.01584 
+Q 379.448136 55.73952 385.417512 55.73952 
+z
+" clip-path="url(#p3e2beb6b6d)" style="fill: #f5f8fa; stroke: #1b3652; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 12.331512 126.12312 
+L 116.795592 126.12312 
+Q 122.764968 126.12312 122.764968 124.39944 
+L 122.764968 91.79316 
+Q 122.764968 90.06948 116.795592 90.06948 
+L 12.331512 90.06948 
+Q 6.362136 90.06948 6.362136 91.79316 
+L 6.362136 124.39944 
+Q 6.362136 126.12312 12.331512 126.12312 
+z
+" clip-path="url(#p3e2beb6b6d)" style="fill: #f5f8fa; stroke: #00838a; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 136.693512 126.12312 
+L 241.157592 126.12312 
+Q 247.126968 126.12312 247.126968 124.39944 
+L 247.126968 91.79316 
+Q 247.126968 90.06948 241.157592 90.06948 
+L 136.693512 90.06948 
+Q 130.724136 90.06948 130.724136 91.79316 
+L 130.724136 124.39944 
+Q 130.724136 126.12312 136.693512 126.12312 
+z
+" clip-path="url(#p3e2beb6b6d)" style="fill: #f5f8fa; stroke: #00838a; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 261.055512 126.12312 
+L 365.519592 126.12312 
+Q 371.488968 126.12312 371.488968 124.39944 
+L 371.488968 91.79316 
+Q 371.488968 90.06948 365.519592 90.06948 
+L 261.055512 90.06948 
+Q 255.086136 90.06948 255.086136 91.79316 
+L 255.086136 124.39944 
+Q 255.086136 126.12312 261.055512 126.12312 
+z
+" clip-path="url(#p3e2beb6b6d)" style="fill: #f5f8fa; stroke: #00838a; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 385.417512 126.12312 
+L 489.881592 126.12312 
+Q 495.850968 126.12312 495.850968 124.39944 
+L 495.850968 91.79316 
+Q 495.850968 90.06948 489.881592 90.06948 
+L 385.417512 90.06948 
+Q 379.448136 90.06948 379.448136 91.79316 
+L 379.448136 124.39944 
+Q 379.448136 126.12312 385.417512 126.12312 
+z
+" clip-path="url(#p3e2beb6b6d)" style="fill: #f5f8fa; stroke: #00838a; stroke-width: 0.85; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="5.36724" y="16.627866" transform="rotate(-0 5.36724 16.627866)">a  离线阶段  学习并冻结预测模型</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="5.36724" y="85.537956" transform="rotate(-0 5.36724 85.537956)">b  在线阶段  搜索参数并回验候选</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #1b3652" transform="translate(36.033318 35.596796)">SSFM 生成样本</text>
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #1b3652" transform="translate(30.81799 44.593733)">参数 p 与复场标签</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #1b3652" transform="translate(158.238974 35.608968)">训练集拟合 POD</text>
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #1b3652" transform="translate(159.638099 44.613593)">均值 μ 与基底 B</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #1b3652" transform="translate(287.05588 35.612811)">MLP 学习系数</text>
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #1b3652" transform="translate(280.487552 44.593093)">验证集选择检查点</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #1b3652" transform="translate(413.049552 35.628827)">冻结部署模型</text>
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #1b3652" transform="translate(409.431943 44.593733)">预定随机种子 0</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 124.766419 37.7127 
+Q 126.746022 37.7127 127.60759 37.7127 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+    <path d="M 123.60759 35.7127 
+L 127.60759 37.7127 
+L 123.60759 39.7127 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 249.128419 37.7127 
+Q 251.108022 37.7127 251.96959 37.7127 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+    <path d="M 247.96959 35.7127 
+L 251.96959 37.7127 
+L 247.96959 39.7127 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 373.490419 37.7127 
+Q 375.470022 37.7127 376.33159 37.7127 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+    <path d="M 372.33159 35.7127 
+L 376.33159 37.7127 
+L 372.33159 39.7127 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #00838a" transform="translate(39.963552 105.992568)">设定设计目标</text>
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #00838a" transform="translate(27.663552 114.972849)">目标复场或压缩指标</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #00838a" transform="translate(160.225552 105.991927)">有界多起点搜索</text>
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #00838a" transform="translate(156.125552 114.988864)">迭代更新设计参数</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #00838a" transform="translate(288.687552 105.972068)">代理计算目标</text>
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #00838a" transform="translate(280.487552 114.993349)">可选输入自动梯度</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #00838a" transform="translate(402.388911 105.952208)">4000步 SSFM 回验</text>
+    <text style="font-size: 8.2px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; fill: #00838a" transform="translate(408.949552 114.988864)">报告误差或脉宽</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 124.766419 108.0963 
+Q 126.746022 108.0963 127.60759 108.0963 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+    <path d="M 123.60759 106.0963 
+L 127.60759 108.0963 
+L 123.60759 110.0963 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 249.128419 108.0963 
+Q 251.108022 108.0963 251.96959 108.0963 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+    <path d="M 247.96959 106.0963 
+L 251.96959 108.0963 
+L 247.96959 110.0963 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 373.490419 108.0963 
+Q 375.470022 108.0963 376.33159 108.0963 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+    <path d="M 372.33159 106.0963 
+L 376.33159 108.0963 
+L 372.33159 110.0963 
+" style="fill: none; stroke: #7b8795; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 309.348531 127.588777 
+Q 251.602423 140.995292 194.836474 127.815614 
+" style="fill: none; stroke: #00838a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 198.280515 130.668435 
+L 194.836474 127.815614 
+L 199.185155 126.772074 
+" style="fill: none; stroke: #00838a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.5px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #00838a" x="251.604" y="143.470245" transform="rotate(-0 251.604 143.470245)">目标值与梯度反馈</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3e2beb6b6d">
+   <rect x="2.88" y="2.88" width="497.448" height="143.64"/>
+  </clipPath>
+ </defs>
+</svg>

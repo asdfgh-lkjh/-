@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "input_metrics": {
+    "rms": 0.9068996821171089,
+    "center_energy_fraction": 0.7612712124642329,
+    "objective": 1.1193643937678837,
+    "centroid": 6.167905692361981e-17,
+    "energy": 4.5,
+    "fwhm": 1.7636575928213687,
+    "peak_tau": 0.0,
+    "peak_intensity": 2.25,
+    "half_max_components": 1,
+    "fwhm_boundary_clipped": false,
+    "rms_compression_factor": 1.0
+  },
+  "objective_torch_numpy_abs": 0.0,
+  "gradient_relative_error": 1.5848719155991772e-09,
+  "two_peak_fwhm": {
+    "fwhm": 0.5307433134454449,
+    "peak_tau": -2.96875,
+    "peak_intensity": 0.9902819038736083,
+    "half_max_components": 2,
+    "fwhm_boundary_clipped": false
+  },
+  "protocol": {
+    "amplitudes": [
+      1.2,
+      1.5,
+      1.8
+    ],
+    "methods": [
+      "ssfm100_nm4",
+      "proxy_lbfgs4_refine100"
+    ],
+    "fixed_main_figure_amplitude": 1.5,
+    "starts_unit_square": [
+      [
+        0.25,
+        0.25
+      ],
+      [
+        0.75,
+        0.25
+      ],
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.75,
+        0.75
+      ]
+    ],
+    "physical_bounds_C_xi": [
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        0.5,
+        4.0
+      ]
+    ],
+    "objective": "RMS_width / input_RMS_width + 0.5 * (1 - fixed_center_energy_fraction)",
+    "rms_definition": "intensity-weighted second central moment over the full time window",
+    "input_rms": 0.9068996821171089,
+    "fixed_center_window": [
+      -1.0,
+      1.0
+    ],
+    "window_discretization": "integrate piecewise-linear intensity exactly over [-1,1] using fixed quadrature weights",
+    "fwhm_definition": "linearly interpolated connected half-height component of global main peak; nearest center in ties",
+    "fwhm_role": "auxiliary only; disconnected satellites excluded from FWHM but included in RMS and energy fraction",
+    "max_oracle_calls_per_method_amplitude": 400,
+    "budget_split": {
+      "ssfm100_nm4": "4 starts x 100 SSFM100 calls",
+      "proxy_lbfgs4_refine100": "4 starts x (50 proxy value+gradient calls + 50 SSFM100 calls)"
+    },
+    "fairness": "same starts, bounds and max oracle calls; a gradient call is not equal compute to a physics call, so actual end-to-end time is reported",
+    "selection": "choose best among four local candidates using SSFM100 objective only",
+    "verification_steps": 4000,
+    "verification_grid": 1024,
+    "time_includes": "all local searches, candidate selection, one SSFM4000 solve and metric calculation",
+    "time_excludes": "one-off model loading/warmup, landscape plotting, robustness campaign and resolution audit, reported separately",
+    "robustness": {
+      "seed": 8401,
+      "n": 32,
+      "distribution": "shared zero-mean Gaussian draws in C and xi, std=1% of each allowed range, clipped to bounds",
+      "std_as_range_fraction": 0.01,
+      "physical_std_C_xi": [
+        0.01,
+        0.035
+      ],
+      "note": "same raw draws for every amplitude/method; clipping can induce nonzero mean near boundaries"
+    },
+    "landscape": "61x61 frozen direct_0 proxy objective; not high-precision physical truth",
+    "predeclared": true
+  }
+}

@@ -1,0 +1,1658 @@
+{
+  "protocol": {
+    "amplitudes": [
+      1.2,
+      1.5,
+      1.8
+    ],
+    "methods": [
+      "ssfm100_nm4",
+      "proxy_lbfgs4_refine100"
+    ],
+    "fixed_main_figure_amplitude": 1.5,
+    "starts_unit_square": [
+      [
+        0.25,
+        0.25
+      ],
+      [
+        0.75,
+        0.25
+      ],
+      [
+        0.25,
+        0.75
+      ],
+      [
+        0.75,
+        0.75
+      ]
+    ],
+    "physical_bounds_C_xi": [
+      [
+        -0.5,
+        0.5
+      ],
+      [
+        0.5,
+        4.0
+      ]
+    ],
+    "objective": "RMS_width / input_RMS_width + 0.5 * (1 - fixed_center_energy_fraction)",
+    "rms_definition": "intensity-weighted second central moment over the full time window",
+    "input_rms": 0.9068996821171089,
+    "fixed_center_window": [
+      -1.0,
+      1.0
+    ],
+    "window_discretization": "integrate piecewise-linear intensity exactly over [-1,1] using fixed quadrature weights",
+    "fwhm_definition": "linearly interpolated connected half-height component of global main peak; nearest center in ties",
+    "fwhm_role": "auxiliary only; disconnected satellites excluded from FWHM but included in RMS and energy fraction",
+    "max_oracle_calls_per_method_amplitude": 400,
+    "budget_split": {
+      "ssfm100_nm4": "4 starts x 100 SSFM100 calls",
+      "proxy_lbfgs4_refine100": "4 starts x (50 proxy value+gradient calls + 50 SSFM100 calls)"
+    },
+    "fairness": "same starts, bounds and max oracle calls; a gradient call is not equal compute to a physics call, so actual end-to-end time is reported",
+    "selection": "choose best among four local candidates using SSFM100 objective only",
+    "verification_steps": 4000,
+    "verification_grid": 1024,
+    "resolution_audit_thresholds": {
+      "field_step_rel": 0.0001,
+      "field_grid_rel": 0.001,
+      "rms_rel_change": 0.005,
+      "fwhm_rel_change": 0.02
+    },
+    "resolution_audit_note": "prespecified reporting tolerances; failed metrics are flagged, not silently treated as converged",
+    "time_includes": "all local searches, candidate selection, one SSFM4000 solve and metric calculation",
+    "time_excludes": "one-off model loading/warmup, landscape plotting, robustness campaign and resolution audit, reported separately",
+    "robustness": {
+      "seed": 8401,
+      "n": 32,
+      "distribution": "shared zero-mean Gaussian draws in C and xi, std=1% of each allowed range, clipped to bounds",
+      "std_as_range_fraction": 0.01,
+      "physical_std_C_xi": [
+        0.01,
+        0.035
+      ],
+      "note": "same raw draws for every amplitude/method; clipping can induce nonzero mean near boundaries"
+    },
+    "landscape": "61x61 frozen direct_0 proxy objective; not high-precision physical truth",
+    "predeclared": true
+  },
+  "environment": {
+    "python": "3.9.12 (tags/v3.9.12:b28265d, Mar 23 2022, 23:52:46) [MSC v.1929 64 bit (AMD64)]",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4",
+    "scipy": "1.10.1",
+    "platform": "Windows-10-10.0.22631-SP0",
+    "torch_threads": 2
+  },
+  "setup_s": 0.17704449999999916,
+  "resolution_audit_s": 4.762446800000006,
+  "landscape_s": 0.6394653999999989,
+  "rows": [
+    {
+      "amplitude": 1.2,
+      "method": "ssfm100_nm4",
+      "estimated_params": [
+        1.2,
+        0.5,
+        1.2212137541442631
+      ],
+      "q2": [
+        1.0,
+        0.20606107261264664
+      ],
+      "selected_start": 0,
+      "candidates": [
+        {
+          "start_index": 0,
+          "start_q": [
+            0.25,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.20606107261264664
+              ],
+              "objective": 0.4445870035815935,
+              "calls": 64,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.5197041000000002
+            }
+          ],
+          "q": [
+            1.0,
+            0.20606107261264664
+          ],
+          "physical_search_objective": 0.4445870035815935
+        },
+        {
+          "start_index": 1,
+          "start_q": [
+            0.75,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.2060624806559644
+              ],
+              "objective": 0.4445870035854561,
+              "calls": 53,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.45039249999999953
+            }
+          ],
+          "q": [
+            1.0,
+            0.2060624806559644
+          ],
+          "physical_search_objective": 0.4445870035854561
+        },
+        {
+          "start_index": 2,
+          "start_q": [
+            0.25,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.20606276304461246
+              ],
+              "objective": 0.44458700359205294,
+              "calls": 64,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.4991475000000012
+            }
+          ],
+          "q": [
+            1.0,
+            0.20606276304461246
+          ],
+          "physical_search_objective": 0.44458700359205294
+        },
+        {
+          "start_index": 3,
+          "start_q": [
+            0.75,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.20597015058632967
+              ],
+              "objective": 0.44458710573289434,
+              "calls": 100,
+              "kind": "ssfm100",
+              "status": "Maximum number of function evaluations has been exceeded.",
+              "scipy_success": false,
+              "seconds": 0.8103601999999999
+            }
+          ],
+          "q": [
+            1.0,
+            0.20597015058632967
+          ],
+          "physical_search_objective": 0.44458710573289434
+        }
+      ],
+      "search_objective_ssfm100": 0.4445870035815935,
+      "verified": {
+        "rms": 0.39731080724208634,
+        "center_energy_fraction": 0.9870973103222195,
+        "objective": 0.44454920183073027,
+        "centroid": -1.677381227742242e-13,
+        "energy": 2.8800000000015236,
+        "fwhm": 0.8731583578559796,
+        "peak_tau": 0.0,
+        "peak_intensity": 3.0359261455395954,
+        "half_max_components": 1,
+        "fwhm_boundary_clipped": false,
+        "rms_compression_factor": 2.2825950504903427
+      },
+      "search_s": 2.2797348,
+      "verify_s": 0.3417048000000005,
+      "total_s": 2.6214396000000004,
+      "proxy_value_gradient_calls": 0,
+      "ssfm100_calls": 281,
+      "robustness": {
+        "n": 32,
+        "verification_steps": 4000,
+        "seconds": 3.946193700000002,
+        "clipped_sample_fraction": 0.625,
+        "clipped_coordinate_fraction": [
+          0.625,
+          0.0
+        ],
+        "nominal_objective": 0.44454920183073027,
+        "summaries": {
+          "objective": {
+            "mean": 0.44670233490945593,
+            "std": 0.002834750798457644,
+            "p05": 0.44458136070757753,
+            "p50": 0.44594169556705576,
+            "p95": 0.45191348878907556,
+            "min": 0.44454971258854564,
+            "max": 0.45707682082936874
+          },
+          "rms": {
+            "mean": 0.3990407920952942,
+            "std": 0.002275832008242135,
+            "p05": 0.39733508341646967,
+            "p50": 0.3984078462769566,
+            "p95": 0.40323616732144774,
+            "min": 0.3973110620248845,
+            "max": 0.4072808213894203
+          },
+          "fwhm": {
+            "mean": 0.8750715407353011,
+            "std": 0.0025190326742762646,
+            "p05": 0.873030478224817,
+            "p50": 0.8741987838042052,
+            "p95": 0.8786422277526115,
+            "min": 0.8730106702542637,
+            "max": 0.8851815640465124
+          },
+          "center_energy_fraction": {
+            "mean": 0.9866062067176302,
+            "std": 0.0006547036974156246,
+            "p05": 0.9854360253156518,
+            "p50": 0.9867803892766618,
+            "p95": 0.9870873767305425,
+            "min": 0.9840290998736996,
+            "max": 0.9870968506830634
+          },
+          "rms_compression_factor": {
+            "mean": 2.2727699143394693,
+            "std": 0.012802382274081286,
+            "p05": 2.2491026152586615,
+            "p50": 2.276310031916133,
+            "p95": 2.282455592291876,
+            "min": 2.2267183586579433,
+            "max": 2.2825935867355933
+          }
+        },
+        "objective_degradation": {
+          "mean": 0.0021531330787256664,
+          "std": 0.002834750798457644,
+          "p05": 3.215887684727137e-05,
+          "p50": 0.0013924937363254675,
+          "p95": 0.0073642869583453,
+          "min": 5.107578153751291e-07,
+          "max": 0.012527618998638468
+        }
+      },
+      "resolution_audit": {
+        "field_rel_4000_vs8000": 8.541612043355232e-08,
+        "field_rel_grid1024_vs2048": 6.15590568340664e-13,
+        "grid2048_steps8000_metrics": {
+          "rms": 0.3973107927512379,
+          "center_energy_fraction": 0.9872894538221031,
+          "objective": 0.4444531141023415,
+          "centroid": -3.720018120701675e-13,
+          "energy": 2.880000000003209,
+          "fwhm": 0.8717496948964959,
+          "peak_tau": 0.0,
+          "peak_intensity": 3.035926193321391,
+          "half_max_components": 1,
+          "fwhm_boundary_clipped": false,
+          "rms_compression_factor": 2.282595133741892
+        },
+        "rms_absolute_change": -1.4490848465609218e-08,
+        "fwhm_absolute_change": -0.0014086629594837197,
+        "rms_relative_change": 3.647232526774613e-08,
+        "fwhm_relative_change": 0.0016159030140537902,
+        "checks": {
+          "step_converged": true,
+          "grid_converged": true,
+          "rms_stable": true,
+          "fwhm_stable": true
+        }
+      }
+    },
+    {
+      "amplitude": 1.2,
+      "method": "proxy_lbfgs4_refine100",
+      "estimated_params": [
+        1.2,
+        0.5,
+        1.2212071421544461
+      ],
+      "q2": [
+        1.0,
+        0.2060591834726989
+      ],
+      "selected_start": 2,
+      "candidates": [
+        {
+          "start_index": 0,
+          "start_q": [
+            0.25,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.21027671276864449
+              ],
+              "objective": 0.45416334306866213,
+              "calls": 7,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.019519600000000636
+            },
+            {
+              "q": [
+                1.0,
+                0.20605918347176955
+              ],
+              "objective": 0.444587003652389,
+              "calls": 42,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.2951467000000001
+            }
+          ],
+          "q": [
+            1.0,
+            0.20605918347176955
+          ],
+          "physical_search_objective": 0.444587003652389
+        },
+        {
+          "start_index": 1,
+          "start_q": [
+            0.75,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.21027671276738688
+              ],
+              "objective": 0.4541633430686622,
+              "calls": 11,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.015636199999999434
+            },
+            {
+              "q": [
+                1.0,
+                0.20605918347051183
+              ],
+              "objective": 0.4445870036523889,
+              "calls": 44,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.424577600000001
+            }
+          ],
+          "q": [
+            1.0,
+            0.20605918347051183
+          ],
+          "physical_search_objective": 0.4445870036523889
+        },
+        {
+          "start_index": 2,
+          "start_q": [
+            0.25,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.2102767127695739
+              ],
+              "objective": 0.4541633430686621,
+              "calls": 14,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.018956799999999774
+            },
+            {
+              "q": [
+                1.0,
+                0.2060591834726989
+              ],
+              "objective": 0.4445870036523887,
+              "calls": 42,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.33893929999999983
+            }
+          ],
+          "q": [
+            1.0,
+            0.2060591834726989
+          ],
+          "physical_search_objective": 0.4445870036523887
+        },
+        {
+          "start_index": 3,
+          "start_q": [
+            0.75,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.21027671276938734
+              ],
+              "objective": 0.4541633430686622,
+              "calls": 21,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.042585300000000714
+            },
+            {
+              "q": [
+                1.0,
+                0.2060591834725123
+              ],
+              "objective": 0.44458700365238885,
+              "calls": 41,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.3444362999999999
+            }
+          ],
+          "q": [
+            1.0,
+            0.2060591834725123
+          ],
+          "physical_search_objective": 0.44458700365238885
+        }
+      ],
+      "search_objective_ssfm100": 0.4445870036523887,
+      "verified": {
+        "rms": 0.3973108066065876,
+        "center_energy_fraction": 0.9870973065642045,
+        "objective": 0.4445492030090001,
+        "centroid": -1.679790565903182e-13,
+        "energy": 2.8800000000017594,
+        "fwhm": 0.8731584879238905,
+        "peak_tau": 0.0,
+        "peak_intensity": 3.0359257291890875,
+        "half_max_components": 1,
+        "fwhm_boundary_clipped": false,
+        "rms_compression_factor": 2.282595054141354
+      },
+      "search_s": 1.4999426000000007,
+      "verify_s": 0.3248635999999987,
+      "total_s": 1.8248061999999994,
+      "proxy_value_gradient_calls": 53,
+      "ssfm100_calls": 169,
+      "robustness": {
+        "n": 32,
+        "verification_steps": 4000,
+        "seconds": 4.2056360999999995,
+        "clipped_sample_fraction": 0.625,
+        "clipped_coordinate_fraction": [
+          0.625,
+          0.0
+        ],
+        "nominal_objective": 0.4445492030090001,
+        "summaries": {
+          "objective": {
+            "mean": 0.4467023483737277,
+            "std": 0.0028345722871118955,
+            "p05": 0.44458143230607305,
+            "p50": 0.44594218578135736,
+            "p95": 0.45191327667301234,
+            "min": 0.4445497221299414,
+            "max": 0.45707537638843926
+          },
+          "rms": {
+            "mean": 0.3990408010617046,
+            "std": 0.0022756907511044945,
+            "p05": 0.39733513872339776,
+            "p50": 0.3984082339331668,
+            "p95": 0.40323599635635815,
+            "min": 0.39731106803340743,
+            "max": 0.4072796747192744
+          },
+          "fwhm": {
+            "mean": 0.8750716706709338,
+            "std": 0.0025190441455335095,
+            "p05": 0.873030485175699,
+            "p50": 0.8741988544872183,
+            "p95": 0.8786417355955214,
+            "min": 0.873010629462069,
+            "max": 0.8851820611975423
+          },
+          "center_energy_fraction": {
+            "mean": 0.9866061995628512,
+            "std": 0.0006546582483461657,
+            "p05": 0.9854360725158022,
+            "p50": 0.9867803211611406,
+            "p95": 0.9870873835201157,
+            "min": 0.9840294599860188,
+            "max": 0.9870968448509612
+          },
+          "rms_compression_factor": {
+            "mean": 2.2727698545863744,
+            "std": 0.012801604939549209,
+            "p05": 2.2491036026199436,
+            "p50": 2.2763078171216424,
+            "p95": 2.282455274593022,
+            "min": 2.2267246278425445,
+            "max": 2.2825935522160017
+          }
+        },
+        "objective_degradation": {
+          "mean": 0.002153145364727556,
+          "std": 0.0028345722871118955,
+          "p05": 3.222929707297206e-05,
+          "p50": 0.0013929827723572763,
+          "p95": 0.007364073664012238,
+          "min": 5.191209413446529e-07,
+          "max": 0.012526173379439176
+        }
+      },
+      "resolution_audit": {
+        "field_rel_4000_vs8000": 8.54139496475683e-08,
+        "field_rel_grid1024_vs2048": 6.210365991338836e-13,
+        "grid2048_steps8000_metrics": {
+          "rms": 0.3973107921161752,
+          "center_energy_fraction": 0.9872894501630569,
+          "objective": 0.4444531152316078,
+          "centroid": -3.73110107624289e-13,
+          "energy": 2.8800000000030046,
+          "fwhm": 0.8717498289991183,
+          "peak_tau": 0.0,
+          "peak_intensity": 3.0359257769685306,
+          "half_max_components": 1,
+          "fwhm_boundary_clipped": false,
+          "rms_compression_factor": 2.2825951373903983
+        },
+        "rms_absolute_change": -1.4490412370005146e-08,
+        "fwhm_absolute_change": -0.0014086589247721548,
+        "rms_relative_change": 3.647122770772381e-08,
+        "fwhm_relative_change": 0.0016158981371863046,
+        "checks": {
+          "step_converged": true,
+          "grid_converged": true,
+          "rms_stable": true,
+          "fwhm_stable": true
+        }
+      }
+    },
+    {
+      "amplitude": 1.5,
+      "method": "ssfm100_nm4",
+      "estimated_params": [
+        1.5,
+        0.5,
+        0.9885224702067712
+      ],
+      "q2": [
+        1.0,
+        0.13957784863050604
+      ],
+      "selected_start": 0,
+      "candidates": [
+        {
+          "start_index": 0,
+          "start_q": [
+            0.25,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.13957784863050604
+              ],
+              "objective": 0.40318141547609276,
+              "calls": 71,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.6082023000000021
+            }
+          ],
+          "q": [
+            1.0,
+            0.13957784863050604
+          ],
+          "physical_search_objective": 0.40318141547609276
+        },
+        {
+          "start_index": 1,
+          "start_q": [
+            0.75,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.139576942444546
+              ],
+              "objective": 0.4031814155166555,
+              "calls": 62,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.5229067999999977
+            }
+          ],
+          "q": [
+            1.0,
+            0.139576942444546
+          ],
+          "physical_search_objective": 0.4031814155166555
+        },
+        {
+          "start_index": 2,
+          "start_q": [
+            0.25,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.13957909302926105
+              ],
+              "objective": 0.4031814154953835,
+              "calls": 65,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.5809526999999974
+            }
+          ],
+          "q": [
+            1.0,
+            0.13957909302926105
+          ],
+          "physical_search_objective": 0.4031814154953835
+        },
+        {
+          "start_index": 3,
+          "start_q": [
+            0.75,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                0.6911071777343745,
+                1.0
+              ],
+              "objective": 1.1004559942919088,
+              "calls": 48,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.3721955000000001
+            }
+          ],
+          "q": [
+            0.6911071777343745,
+            1.0
+          ],
+          "physical_search_objective": 1.1004559942919088
+        }
+      ],
+      "search_objective_ssfm100": 0.40318141547609276,
+      "verified": {
+        "rms": 0.35595792496876033,
+        "center_energy_fraction": 0.9787230676883486,
+        "objective": 0.40313824533514525,
+        "centroid": -1.0927986910437084e-13,
+        "energy": 4.5000000000021645,
+        "fwhm": 0.5971767759853002,
+        "peak_tau": 0.0,
+        "peak_intensity": 6.804500870874323,
+        "half_max_components": 1,
+        "fwhm_boundary_clipped": false,
+        "rms_compression_factor": 2.547772134014717
+      },
+      "search_s": 2.0843673000000003,
+      "verify_s": 0.29561419999999927,
+      "total_s": 2.3799814999999995,
+      "proxy_value_gradient_calls": 0,
+      "ssfm100_calls": 246,
+      "robustness": {
+        "n": 32,
+        "verification_steps": 4000,
+        "seconds": 4.3280387000000005,
+        "clipped_sample_fraction": 0.625,
+        "clipped_coordinate_fraction": [
+          0.625,
+          0.0
+        ],
+        "nominal_objective": 0.40313824533514525,
+        "summaries": {
+          "objective": {
+            "mean": 0.4070288915297604,
+            "std": 0.005409285925024353,
+            "p05": 0.40321137894726233,
+            "p50": 0.4054418957687735,
+            "p95": 0.414619443834281,
+            "min": 0.4031393302792219,
+            "max": 0.43113590721299483
+          },
+          "rms": {
+            "mean": 0.35920191417178354,
+            "std": 0.0044633924872820654,
+            "p05": 0.35602244587938403,
+            "p50": 0.3578938375665927,
+            "p95": 0.3655809355248314,
+            "min": 0.3559593028342236,
+            "max": 0.37895061265282554
+          },
+          "fwhm": {
+            "mean": 0.5992079279001568,
+            "std": 0.0028133284877259143,
+            "p05": 0.5972129261951253,
+            "p50": 0.598279300226987,
+            "p95": 0.6029292776662744,
+            "min": 0.5971816041978368,
+            "max": 0.611938763016364
+          },
+          "center_energy_fraction": {
+            "mean": 0.9780957952353703,
+            "std": 0.0009893813593525717,
+            "p05": 0.9769824458121207,
+            "p50": 0.978421542026537,
+            "p95": 0.9787190894336576,
+            "min": 0.973433876347185,
+            "max": 0.978723936428371
+          },
+          "rms_compression_factor": {
+            "mean": 2.525127651082581,
+            "std": 0.030304936147150224,
+            "p05": 2.480709263045096,
+            "p50": 2.5339907756086886,
+            "p95": 2.54731043219031,
+            "min": 2.3931870060016562,
+            "max": 2.547762271968118
+          }
+        },
+        "objective_degradation": {
+          "mean": 0.0038906461946151723,
+          "std": 0.005409285925024353,
+          "p05": 7.313361211707115e-05,
+          "p50": 0.002303650433628235,
+          "p95": 0.01148119849913575,
+          "min": 1.0849440766347307e-06,
+          "max": 0.027997661877849578
+        }
+      },
+      "resolution_audit": {
+        "field_rel_4000_vs8000": 3.618619803683816e-07,
+        "field_rel_grid1024_vs2048": 2.752130496390606e-11,
+        "grid2048_steps8000_metrics": {
+          "rms": 0.35595790442787345,
+          "center_energy_fraction": 0.9787137873095578,
+          "objective": 0.4031428628749717,
+          "centroid": -2.4838156223118926e-13,
+          "energy": 4.500000000004125,
+          "fwhm": 0.596559774871578,
+          "peak_tau": 0.0,
+          "peak_intensity": 6.80450140426244,
+          "half_max_components": 1,
+          "fwhm_boundary_clipped": false,
+          "rms_compression_factor": 2.5477722810363126
+        },
+        "rms_absolute_change": -2.0540886880304754e-08,
+        "fwhm_absolute_change": -0.0006170011137222042,
+        "rms_relative_change": 5.7705943946714305e-08,
+        "fwhm_relative_change": 0.0010342653657045963,
+        "checks": {
+          "step_converged": true,
+          "grid_converged": true,
+          "rms_stable": true,
+          "fwhm_stable": true
+        }
+      }
+    },
+    {
+      "amplitude": 1.5,
+      "method": "proxy_lbfgs4_refine100",
+      "estimated_params": [
+        1.5,
+        0.5,
+        0.98852551183919
+      ],
+      "q2": [
+        1.0,
+        0.13957871766833999
+      ],
+      "selected_start": 0,
+      "candidates": [
+        {
+          "start_index": 0,
+          "start_q": [
+            0.25,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                0.9789415393379901,
+                0.1444487019449327
+              ],
+              "objective": 0.4237049351235639,
+              "calls": 14,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.0358375000000013
+            },
+            {
+              "q": [
+                1.0,
+                0.13957871766833999
+              ],
+              "objective": 0.4031814154804242,
+              "calls": 50,
+              "kind": "ssfm100",
+              "status": "Maximum number of function evaluations has been exceeded.",
+              "scipy_success": false,
+              "seconds": 0.4280676000000003
+            }
+          ],
+          "q": [
+            1.0,
+            0.13957871766833999
+          ],
+          "physical_search_objective": 0.4031814154804242
+        },
+        {
+          "start_index": 1,
+          "start_q": [
+            0.75,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                0.9789415393138647,
+                0.14444870209343466
+              ],
+              "objective": 0.42370493512356416,
+              "calls": 13,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.020706200000002895
+            },
+            {
+              "q": [
+                1.0,
+                0.1395787178168419
+              ],
+              "objective": 0.403181415480428,
+              "calls": 50,
+              "kind": "ssfm100",
+              "status": "Maximum number of function evaluations has been exceeded.",
+              "scipy_success": false,
+              "seconds": 0.45296300000000045
+            }
+          ],
+          "q": [
+            1.0,
+            0.1395787178168419
+          ],
+          "physical_search_objective": 0.403181415480428
+        },
+        {
+          "start_index": 2,
+          "start_q": [
+            0.25,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                0.9789415375511017,
+                0.14444870266641918
+              ],
+              "objective": 0.4237049351235641,
+              "calls": 14,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "scipy_success": true,
+              "seconds": 0.025905600000001527
+            },
+            {
+              "q": [
+                1.0,
+                0.13957871838982644
+              ],
+              "objective": 0.4031814154804447,
+              "calls": 50,
+              "kind": "ssfm100",
+              "status": "Maximum number of function evaluations has been exceeded.",
+              "scipy_success": false,
+              "seconds": 0.48610309999999757
+            }
+          ],
+          "q": [
+            1.0,
+            0.13957871838982644
+          ],
+          "physical_search_objective": 0.4031814154804447
+        },
+        {
+          "start_index": 3,
+          "start_q": [
+            0.75,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                0.6913883381944007,
+                1.0
+              ],
+              "objective": 1.1093030062552867,
+              "calls": 8,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.012542999999997306
+            },
+            {
+              "q": [
+                0.691108586960644,
+                1.0
+              ],
+              "objective": 1.1004559942760956,
+              "calls": 43,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.4400777999999974
+            }
+          ],
+          "q": [
+            0.691108586960644,
+            1.0
+          ],
+          "physical_search_objective": 1.1004559942760956
+        }
+      ],
+      "search_objective_ssfm100": 0.4031814154804242,
+      "verified": {
+        "rms": 0.35595792204321924,
+        "center_energy_fraction": 0.978723062745165,
+        "objective": 0.4031382445808664,
+        "centroid": -1.0894063429127786e-13,
+        "energy": 4.500000000002711,
+        "fwhm": 0.597176755213236,
+        "peak_tau": 0.0,
+        "peak_intensity": 6.804501066281204,
+        "half_max_components": 1,
+        "fwhm_boundary_clipped": false,
+        "rms_compression_factor": 2.547772154954304
+      },
+      "search_s": 1.9023487999999986,
+      "verify_s": 0.29535789999999906,
+      "total_s": 2.1977066999999977,
+      "proxy_value_gradient_calls": 49,
+      "ssfm100_calls": 193,
+      "robustness": {
+        "n": 32,
+        "verification_steps": 4000,
+        "seconds": 3.8634357999999978,
+        "clipped_sample_fraction": 0.625,
+        "clipped_coordinate_fraction": [
+          0.625,
+          0.0
+        ],
+        "nominal_objective": 0.4031382445808664,
+        "summaries": {
+          "objective": {
+            "mean": 0.40702889619985505,
+            "std": 0.005409546633084666,
+            "p05": 0.403211303777979,
+            "p50": 0.4054421114137634,
+            "p95": 0.4146195812450155,
+            "min": 0.4031393206860063,
+            "max": 0.4311373521005476
+          },
+          "rms": {
+            "mean": 0.35920191557845366,
+            "std": 0.004463604070338456,
+            "p05": 0.35602238142274445,
+            "p50": 0.3578940136041228,
+            "p95": 0.3655810470403293,
+            "min": 0.3559592925998121,
+            "max": 0.3789517974496377
+          },
+          "fwhm": {
+            "mean": 0.5992079136873891,
+            "std": 0.0028134647740024462,
+            "p05": 0.5972129201956852,
+            "p50": 0.5982792852619526,
+            "p95": 0.6029293405771756,
+            "min": 0.5971815787554726,
+            "max": 0.6119395803834552
+          },
+          "center_energy_fraction": {
+            "mean": 0.9780957889973325,
+            "std": 0.000989435581298522,
+            "p05": 0.9769824169175166,
+            "p50": 0.9784215447817424,
+            "p95": 0.9787190976249925,
+            "min": 0.9734335994229505,
+            "max": 0.9787239330446951
+          },
+          "rms_compression_factor": {
+            "mean": 2.5251276746786058,
+            "std": 0.030306282415168587,
+            "p05": 2.480708511502161,
+            "p50": 2.533989529128543,
+            "p95": 2.547310893345933,
+            "min": 2.393179523677111,
+            "max": 2.547762345220448
+          }
+        },
+        "objective_degradation": {
+          "mean": 0.003890651618988668,
+          "std": 0.005409546633084666,
+          "p05": 7.305919711256826e-05,
+          "p50": 0.002303866832897017,
+          "p95": 0.011481336664149161,
+          "min": 1.0761051398855415e-06,
+          "max": 0.02799910751968121
+        }
+      },
+      "resolution_audit": {
+        "field_rel_4000_vs8000": 3.6186761746698126e-07,
+        "field_rel_grid1024_vs2048": 2.7523306552748782e-11,
+        "grid2048_steps8000_metrics": {
+          "rms": 0.35595790150206374,
+          "center_energy_fraction": 0.9787137823453321,
+          "objective": 0.40314286213091766,
+          "centroid": -2.4685500557232e-13,
+          "energy": 4.500000000004327,
+          "fwhm": 0.5965597534878743,
+          "peak_tau": 0.0,
+          "peak_intensity": 6.804501599676367,
+          "half_max_components": 1,
+          "fwhm_boundary_clipped": false,
+          "rms_compression_factor": 2.547772301977825
+        },
+        "rms_absolute_change": -2.0541155498765562e-08,
+        "fwhm_absolute_change": -0.000617001725361721,
+        "rms_relative_change": 5.770669905650759e-08,
+        "fwhm_relative_change": 0.0010342664280557476,
+        "checks": {
+          "step_converged": true,
+          "grid_converged": true,
+          "rms_stable": true,
+          "fwhm_stable": true
+        }
+      }
+    },
+    {
+      "amplitude": 1.8,
+      "method": "ssfm100_nm4",
+      "estimated_params": [
+        1.8,
+        0.5,
+        0.7686843872070314
+      ],
+      "q2": [
+        1.0,
+        0.07676696777343753
+      ],
+      "selected_start": 1,
+      "candidates": [
+        {
+          "start_index": 0,
+          "start_q": [
+            0.25,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.07676575968944259
+              ],
+              "objective": 0.4804693746427815,
+              "calls": 59,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.4090481999999973
+            }
+          ],
+          "q": [
+            1.0,
+            0.07676575968944259
+          ],
+          "physical_search_objective": 0.4804693746427815
+        },
+        {
+          "start_index": 1,
+          "start_q": [
+            0.75,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                1.0,
+                0.07676696777343753
+              ],
+              "objective": 0.48046937463359024,
+              "calls": 66,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.502691200000001
+            }
+          ],
+          "q": [
+            1.0,
+            0.07676696777343753
+          ],
+          "physical_search_objective": 0.48046937463359024
+        },
+        {
+          "start_index": 2,
+          "start_q": [
+            0.25,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                0.7101232741580592,
+                0.6598916509757864
+              ],
+              "objective": 0.8315265106074357,
+              "calls": 76,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.5761988999999978
+            }
+          ],
+          "q": [
+            0.7101232741580592,
+            0.6598916509757864
+          ],
+          "physical_search_objective": 0.8315265106074357
+        },
+        {
+          "start_index": 3,
+          "start_q": [
+            0.75,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                0.710122179287823,
+                0.6598920203493946
+              ],
+              "objective": 0.831526510619128,
+              "calls": 72,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.5506263999999987
+            }
+          ],
+          "q": [
+            0.710122179287823,
+            0.6598920203493946
+          ],
+          "physical_search_objective": 0.831526510619128
+        }
+      ],
+      "search_objective_ssfm100": 0.48046937463359024,
+      "verified": {
+        "rms": 0.4096520110093758,
+        "center_energy_fraction": 0.9425327079474674,
+        "objective": 0.48043962750049624,
+        "centroid": -7.821247079338278e-14,
+        "energy": 6.48000000000337,
+        "fwhm": 0.43838717384769943,
+        "peak_tau": 0.0,
+        "peak_intensity": 12.770984278263002,
+        "half_max_components": 1,
+        "fwhm_boundary_clipped": false,
+        "rms_compression_factor": 2.213829439973999
+      },
+      "search_s": 2.0386601000000013,
+      "verify_s": 0.3157986000000008,
+      "total_s": 2.354458700000002,
+      "proxy_value_gradient_calls": 0,
+      "ssfm100_calls": 273,
+      "robustness": {
+        "n": 32,
+        "verification_steps": 4000,
+        "seconds": 3.750284200000003,
+        "clipped_sample_fraction": 0.625,
+        "clipped_coordinate_fraction": [
+          0.625,
+          0.0
+        ],
+        "nominal_objective": 0.48043962750049624,
+        "summaries": {
+          "objective": {
+            "mean": 0.4862603736149549,
+            "std": 0.008112691754668746,
+            "p05": 0.48055637743296653,
+            "p50": 0.48369245100509384,
+            "p95": 0.4959293513031455,
+            "min": 0.4804412790229464,
+            "max": 0.5228197565506787
+          },
+          "rms": {
+            "mean": 0.4145031277716371,
+            "std": 0.0066533719255272164,
+            "p05": 0.40977725200753246,
+            "p50": 0.412405653292836,
+            "p95": 0.42246467095129225,
+            "min": 0.40965664717095795,
+            "max": 0.44438176207005115
+          },
+          "fwhm": {
+            "mean": 0.44244288320809866,
+            "std": 0.008614598721576218,
+            "p05": 0.43794080709066086,
+            "p50": 0.43978526470297064,
+            "p95": 0.45311863415157705,
+            "min": 0.43790969992444184,
+            "max": 0.48317589573873077
+          },
+          "center_energy_fraction": {
+            "mean": 0.9415894591029487,
+            "std": 0.0015979038449596703,
+            "p05": 0.9393890718979917,
+            "p50": 0.9420359207384026,
+            "p95": 0.9425875802062645,
+            "min": 0.9343625110093261,
+            "max": 0.9425890089541341
+          },
+          "rms_compression_factor": {
+            "mean": 2.188441634480871,
+            "std": 0.033560630914001674,
+            "p05": 2.146746444207287,
+            "p50": 2.1990482924222876,
+            "p95": 2.213152873703983,
+            "min": 2.0408121113983695,
+            "max": 2.213804385648456
+          }
+        },
+        "objective_degradation": {
+          "mean": 0.005820746114458691,
+          "std": 0.008112691754668744,
+          "p05": 0.00011674993247028087,
+          "p50": 0.0032528235045976017,
+          "p95": 0.015489723802649265,
+          "min": 1.6515224501856274e-06,
+          "max": 0.04238012905018246
+        }
+      },
+      "resolution_audit": {
+        "field_rel_4000_vs8000": 8.895084745929277e-07,
+        "field_rel_grid1024_vs2048": 1.8324445406107834e-08,
+        "grid2048_steps8000_metrics": {
+          "rms": 0.4096519964010695,
+          "center_energy_fraction": 0.942464059911098,
+          "objective": 0.4804739354107181,
+          "centroid": -1.5905915130946106e-13,
+          "energy": 6.48000000000674,
+          "fwhm": 0.4376332505786219,
+          "peak_tau": 0.0,
+          "peak_intensity": 12.770985853823754,
+          "half_max_components": 1,
+          "fwhm_boundary_clipped": false,
+          "rms_compression_factor": 2.2138295189197845
+        },
+        "rms_absolute_change": -1.4608306342367428e-08,
+        "fwhm_absolute_change": -0.0007539232690775277,
+        "rms_relative_change": 3.566028353506467e-08,
+        "fwhm_relative_change": 0.0017227284903071677,
+        "checks": {
+          "step_converged": true,
+          "grid_converged": true,
+          "rms_stable": true,
+          "fwhm_stable": true
+        }
+      }
+    },
+    {
+      "amplitude": 1.8,
+      "method": "proxy_lbfgs4_refine100",
+      "estimated_params": [
+        1.8,
+        0.5,
+        0.7686815053102487
+      ],
+      "q2": [
+        1.0,
+        0.07676614437435678
+      ],
+      "selected_start": 2,
+      "candidates": [
+        {
+          "start_index": 0,
+          "start_q": [
+            0.25,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                0.9915459073268111,
+                0.07609475752883234
+              ],
+              "objective": 0.49466856049914865,
+              "calls": 11,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.01757119999999901
+            },
+            {
+              "q": [
+                1.0,
+                0.07676614424758235
+              ],
+              "objective": 0.4804693746256114,
+              "calls": 44,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.3826104000000008
+            }
+          ],
+          "q": [
+            1.0,
+            0.07676614424758235
+          ],
+          "physical_search_objective": 0.4804693746256114
+        },
+        {
+          "start_index": 1,
+          "start_q": [
+            0.75,
+            0.25
+          ],
+          "stages": [
+            {
+              "q": [
+                0.9915459165112641,
+                0.07609475656480767
+              ],
+              "objective": 0.49466856049914915,
+              "calls": 16,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "scipy_success": true,
+              "seconds": 0.027052000000001186
+            },
+            {
+              "q": [
+                1.0,
+                0.07676614328355766
+              ],
+              "objective": 0.48046937462563816,
+              "calls": 44,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.3911192999999997
+            }
+          ],
+          "q": [
+            1.0,
+            0.07676614328355766
+          ],
+          "physical_search_objective": 0.48046937462563816
+        },
+        {
+          "start_index": 2,
+          "start_q": [
+            0.25,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                0.9915459070104462,
+                0.07609475765560682
+              ],
+              "objective": 0.49466856049914854,
+              "calls": 11,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+              "scipy_success": true,
+              "seconds": 0.01999100000000098
+            },
+            {
+              "q": [
+                1.0,
+                0.07676614437435678
+              ],
+              "objective": 0.4804693746256086,
+              "calls": 45,
+              "kind": "ssfm100",
+              "status": "Optimization terminated successfully.",
+              "scipy_success": true,
+              "seconds": 0.37361489999999975
+            }
+          ],
+          "q": [
+            1.0,
+            0.07676614437435678
+          ],
+          "physical_search_objective": 0.4804693746256086
+        },
+        {
+          "start_index": 3,
+          "start_q": [
+            0.75,
+            0.75
+          ],
+          "stages": [
+            {
+              "q": [
+                0.7051071943297905,
+                0.6556326589382271
+              ],
+              "objective": 0.8173644652497345,
+              "calls": 10,
+              "kind": "proxy_gradient",
+              "status": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+              "scipy_success": true,
+              "seconds": 0.017558000000001073
+            },
+            {
+              "q": [
+                0.7101188983282929,
+                0.6598860506235971
+              ],
+              "objective": 0.8315265115870707,
+              "calls": 50,
+              "kind": "ssfm100",
+              "status": "Maximum number of function evaluations has been exceeded.",
+              "scipy_success": false,
+              "seconds": 0.4380316999999998
+            }
+          ],
+          "q": [
+            0.7101188983282929,
+            0.6598860506235971
+          ],
+          "physical_search_objective": 0.8315265115870707
+        }
+      ],
+      "search_objective_ssfm100": 0.4804693746256086,
+      "verified": {
+        "rms": 0.40965202643437015,
+        "center_energy_fraction": 0.9425327403612893,
+        "objective": 0.4804396283020755,
+        "centroid": -7.806255641891059e-14,
+        "energy": 6.4800000000037965,
+        "fwhm": 0.4383869666926131,
+        "peak_tau": 0.0,
+        "peak_intensity": 12.770994889080885,
+        "half_max_components": 1,
+        "fwhm_boundary_clipped": false,
+        "rms_compression_factor": 2.213829356614698
+      },
+      "search_s": 1.6677412000000018,
+      "verify_s": 0.31146419999999964,
+      "total_s": 1.9792054000000014,
+      "proxy_value_gradient_calls": 48,
+      "ssfm100_calls": 183,
+      "robustness": {
+        "n": 32,
+        "verification_steps": 4000,
+        "seconds": 4.364618100000001,
+        "clipped_sample_fraction": 0.625,
+        "clipped_coordinate_fraction": [
+          0.625,
+          0.0
+        ],
+        "nominal_objective": 0.4804396283020755,
+        "summaries": {
+          "objective": {
+            "mean": 0.4862603618697894,
+            "std": 0.008112304391624497,
+            "p05": 0.48055649157060026,
+            "p50": 0.48369272533620083,
+            "p95": 0.4959281815967177,
+            "min": 0.48044129326819013,
+            "max": 0.5228177774525231
+          },
+          "rms": {
+            "mean": 0.4145031336123814,
+            "std": 0.006653063472158224,
+            "p05": 0.40977736242578416,
+            "p50": 0.4124053498486674,
+            "p95": 0.4224644747924209,
+            "min": 0.4096566738638678,
+            "max": 0.4443801377498707
+          },
+          "fwhm": {
+            "mean": 0.44244264024581403,
+            "std": 0.008614097193726088,
+            "p05": 0.4379407927835339,
+            "p50": 0.43978563914265145,
+            "p95": 0.4531175023487659,
+            "min": 0.43790967879057263,
+            "max": 0.4831736156187183
+          },
+          "center_energy_fraction": {
+            "mean": 0.9415894954739641,
+            "std": 0.0015978175008370035,
+            "p05": 0.9393892921200503,
+            "p50": 0.9420359907477892,
+            "p95": 0.9425875791178617,
+            "min": 0.9343628870670337,
+            "max": 0.9425890060262037
+          },
+          "rms_compression_factor": {
+            "mean": 2.1884415571918585,
+            "std": 0.033559197541249995,
+            "p05": 2.146747394548734,
+            "p50": 2.199049909087662,
+            "p95": 2.2131522773979797,
+            "min": 2.040819571075379,
+            "max": 2.2138042413986865
+          }
+        },
+        "objective_degradation": {
+          "mean": 0.00582073356771391,
+          "std": 0.008112304391624497,
+          "p05": 0.0001168632685247556,
+          "p50": 0.0032530970341253518,
+          "p95": 0.015488553294642242,
+          "min": 1.6649661146450612e-06,
+          "max": 0.04237814915044763
+        }
+      },
+      "resolution_audit": {
+        "field_rel_4000_vs8000": 8.894881688930611e-07,
+        "field_rel_grid1024_vs2048": 1.832459289527529e-08,
+        "grid2048_steps8000_metrics": {
+          "rms": 0.4096520118263894,
+          "center_energy_fraction": 0.9424640920731008,
+          "objective": 0.48047393633856594,
+          "centroid": -1.6079387478545544e-13,
+          "energy": 6.480000000005958,
+          "fwhm": 0.4376330354555017,
+          "peak_tau": 0.0,
+          "peak_intensity": 12.770996464605151,
+          "half_max_components": 1,
+          "fwhm_boundary_clipped": false,
+          "rms_compression_factor": 2.213829435558718
+        },
+        "rms_absolute_change": -1.4607980769465456e-08,
+        "fwhm_absolute_change": -0.0007539312371114271,
+        "rms_relative_change": 3.565948743748956e-08,
+        "fwhm_relative_change": 0.0017227475442449464,
+        "checks": {
+          "step_converged": true,
+          "grid_converged": true,
+          "rms_stable": true,
+          "fwhm_stable": true
+        }
+      }
+    }
+  ],
+  "baseline_input": {
+    "rms": 0.9068996821171089,
+    "center_energy_fraction": 0.7612712124642329,
+    "objective": 1.1193643937678837,
+    "centroid": 6.167905692361981e-17,
+    "energy": 4.5,
+    "fwhm": 1.7636575928213687,
+    "peak_tau": 0.0,
+    "peak_intensity": 2.25,
+    "half_max_components": 1,
+    "fwhm_boundary_clipped": false,
+    "rms_compression_factor": 1.0
+  },
+  "total_campaign_s": 43.4981976,
+  "interpretation_limits": [
+    "Three prespecified amplitudes are case studies, not an estimate over all pulses.",
+    "No global optimality guarantee: four fixed local starts only.",
+    "The heatmap is a proxy prediction and may disagree with verified designs.",
+    "FWHM may look favorable while satellites/pedestals remain; use RMS and central energy together."
+  ]
+}

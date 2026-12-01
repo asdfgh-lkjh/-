@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "pages": 6,
+  "composite_figures": 6,
+  "panels": 16,
+  "unchanged_legacy_files": 29,
+  "inverse_runs_recomputed": 360,
+  "compression_designs": 6,
+  "failed_candidates_diagnosed": 29,
+  "course_mapping": {
+    "research_problem_and_value": "1 引言",
+    "data_environment_sources": "4.1",
+    "method_choice": "3",
+    "design_implementation": "3 and 4.1",
+    "quantitative_experiments": "4.2-4.4",
+    "analysis_limits_improvements": "5"
+  },
+  "new_diagnostics": [
+    "spectral composition on 384 existing samples",
+    "projected-gradient mapping on 29 failed candidates",
+    "local chirp-boundary derivative and initial-width checks"
+  ],
+  "pending_user_fields": [
+    "name",
+    "student ID",
+    "GitHub URL",
+    "studentID-name.pdf"
+  ],
+  "sha256": {
+    "深度学习课程设计_学术重构版.docx": "7cbd3d197da1bb835f901516015aa27e9a504af4147fd1f671badffb9b2fa780",
+    "深度学习课程设计_学术重构版.pdf": "97513bcbd36a91be67e0c8909a1738bd88a9943186be9330f3529f3679223c8f",
+    "升级研究\\src\\v5_audit.py": "0ec1f95f717c68e2ee8583c2dffd438fc538fd4c2f93c9d2b6e446916863b8a7",
+    "升级研究\\src\\v5_figures.py": "6dc83c286452192218c59bede9dfa307baf1fbb6531fac00cddcf5805fc0b2b0",
+    "升级研究\\src\\v5_ml_checks.py": "43637f0486c6a5cb87cb57cd2d8f3e5ccee54ad1b8956e9a1267e4df9aa17c73",
+    "升级研究\\src\\v5_physics_checks.py": "096eb540ef9df5ab1db870063bc099ca8e3093b5c5ae206b715b0d99fc7a48a0",
+    "升级研究\\src\\v5_render.py": "3a27c70ff5210706a491f0f58dbae941643d560e0baf7dd8836c16107a0913a9",
+    "升级研究\\src\\v5_report.py": "b079dc13d11be149adaf61f102174cf7cc0cdb1b5e8f1490792ef86e218dd1a9",
+    "升级研究\\results\\v5_ml_checks.json": "1d363a40651f69539f99ef188949923b11ad80f1da37c8d6729f387e9f0e23c6",
+    "升级研究\\results\\v5_physics_checks.json": "08419d1e6eb1e0d7b14c9c80275eafad3acd50dc71b1ddf9f5e67d6e3dfbad7e"
+  }
+}

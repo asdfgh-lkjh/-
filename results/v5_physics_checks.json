@@ -1,0 +1,475 @@
+{
+  "equation": "i*u_xi + 0.5*u_tautau + abs(u)^2*u = 0",
+  "initial": "A*sech(tau)*exp(-i*C*tau^2/2)",
+  "mapping": {
+    "LD": "T0^2/abs(beta2)",
+    "Ps": "abs(beta2)/(gamma*T0^2)",
+    "physical_envelope": "sqrt(Ps)*u",
+    "Ppeak": "A^2*Ps",
+    "soliton_number": "N=sqrt(gamma*Ppeak*T0^2/abs(beta2))=A"
+  },
+  "input_rms": 0.9068996821171089,
+  "local_boundary_checks": [
+    {
+      "A": 1.2,
+      "fixed_xi": 1.2212137541442631,
+      "C_boundary": 0.5,
+      "checks": [
+        {
+          "h": 0.005,
+          "params": [
+            [
+              1.2,
+              0.5,
+              1.2212137541442631
+            ],
+            [
+              1.2,
+              0.495,
+              1.2212137541442631
+            ],
+            [
+              1.2,
+              0.49,
+              1.2212137541442631
+            ]
+          ],
+          "objective": [
+            0.44454920183073027,
+            0.4462730874893765,
+            0.4481095588494635
+          ],
+          "rms": [
+            0.39731080724208634,
+            0.3987227868894313,
+            0.40022223606980606
+          ],
+          "backward_dJ_dC": -0.333518561585161
+        },
+        {
+          "h": 0.001,
+          "params": [
+            [
+              1.2,
+              0.5,
+              1.2212137541442631
+            ],
+            [
+              1.2,
+              0.499,
+              1.2212137541442631
+            ],
+            [
+              1.2,
+              0.498,
+              1.2212137541442631
+            ]
+          ],
+          "objective": [
+            0.44454920183073027,
+            0.4448849265113071,
+            0.4452251847896538
+          ],
+          "rms": [
+            0.39731080724208634,
+            0.3975861662686791,
+            0.39786505012867207
+          ],
+          "backward_dJ_dC": -0.33345788169192314
+        }
+      ],
+      "interpretation": "negative one-sided slope at this design supports an active upper constraint locally; not a global monotonicity or optimality proof"
+    },
+    {
+      "A": 1.5,
+      "fixed_xi": 0.9885224702067712,
+      "C_boundary": 0.5,
+      "checks": [
+        {
+          "h": 0.005,
+          "params": [
+            [
+              1.5,
+              0.5,
+              0.9885224702067712
+            ],
+            [
+              1.5,
+              0.495,
+              0.9885224702067712
+            ],
+            [
+              1.5,
+              0.49,
+              0.9885224702067712
+            ]
+          ],
+          "objective": [
+            0.40313824533514525,
+            0.4049013546737773,
+            0.4067448506269045
+          ],
+          "rms": [
+            0.35595792496876033,
+            0.35748483972533274,
+            0.35907843061180994
+          ],
+          "backward_dJ_dC": -0.3445832062768994
+        },
+        {
+          "h": 0.001,
+          "params": [
+            [
+              1.5,
+              0.5,
+              0.9885224702067712
+            ],
+            [
+              1.5,
+              0.499,
+              0.9885224702067712
+            ],
+            [
+              1.5,
+              0.498,
+              0.9885224702067712
+            ]
+          ],
+          "objective": [
+            0.40313824533514525,
+            0.4034844005741865,
+            0.4038337949545919
+          ],
+          "rms": [
+            0.35595792496876033,
+            0.3562579399982697,
+            0.3565606445235652
+          ],
+          "backward_dJ_dC": -0.34453566835920824
+        }
+      ],
+      "interpretation": "negative one-sided slope at this design supports an active upper constraint locally; not a global monotonicity or optimality proof"
+    },
+    {
+      "A": 1.8,
+      "fixed_xi": 0.7686843872070314,
+      "C_boundary": 0.5,
+      "checks": [
+        {
+          "h": 0.005,
+          "params": [
+            [
+              1.8,
+              0.5,
+              0.7686843872070314
+            ],
+            [
+              1.8,
+              0.495,
+              0.7686843872070314
+            ],
+            [
+              1.8,
+              0.49,
+              0.7686843872070314
+            ]
+          ],
+          "objective": [
+            0.48043962750049624,
+            0.48254191861925716,
+            0.48468272927835393
+          ],
+          "rms": [
+            0.4096520110093758,
+            0.41140502837620246,
+            0.41319125911035237
+          ],
+          "backward_dJ_dC": -0.4166062697186057
+        },
+        {
+          "h": 0.001,
+          "params": [
+            [
+              1.8,
+              0.5,
+              0.7686843872070314
+            ],
+            [
+              1.8,
+              0.499,
+              0.7686843872070314
+            ],
+            [
+              1.8,
+              0.498,
+              0.7686843872070314
+            ]
+          ],
+          "objective": [
+            0.48043962750049624,
+            0.4808569876890565,
+            0.4812758996199216
+          ],
+          "rms": [
+            0.4096520110093758,
+            0.40999994133649814,
+            0.41034921089897797
+          ],
+          "backward_dJ_dC": -0.4165843174078476
+        }
+      ],
+      "interpretation": "negative one-sided slope at this design supports an active upper constraint locally; not a global monotonicity or optimality proof"
+    }
+  ],
+  "short_distance_checks": [
+    {
+      "A": 1.0,
+      "C": -0.5,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9068543371330321,
+        0.9069450271011836
+      ],
+      "d_sigma_d_xi_numeric": 0.45344984075768036,
+      "d_sigma_d_xi_analytic": 0.45344984105855446,
+      "absolute_error": 3.008741034093987e-10
+    },
+    {
+      "A": 1.0,
+      "C": 0.0,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.906899682117108,
+        0.9068996821171083
+      ],
+      "d_sigma_d_xi_numeric": 1.1102230246251565e-12,
+      "d_sigma_d_xi_analytic": -0.0,
+      "absolute_error": 1.1102230246251565e-12
+    },
+    {
+      "A": 1.0,
+      "C": 0.5,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.906945027101184,
+        0.9068543371330323
+      ],
+      "d_sigma_d_xi_numeric": -0.45344984075823547,
+      "d_sigma_d_xi_analytic": -0.45344984105855446,
+      "absolute_error": 3.003189918970861e-10
+    },
+    {
+      "A": 1.2,
+      "C": -0.5,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9068543363243886,
+        0.9069450262925941
+      ],
+      "d_sigma_d_xi_numeric": 0.45344984102746455,
+      "d_sigma_d_xi_analytic": 0.45344984105855446,
+      "absolute_error": 3.1089908425485646e-11
+    },
+    {
+      "A": 1.2,
+      "C": 0.0,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9068996813084929,
+        0.9068996813084934
+      ],
+      "d_sigma_d_xi_numeric": 2.7755575615628914e-12,
+      "d_sigma_d_xi_analytic": -0.0,
+      "absolute_error": 2.7755575615628914e-12
+    },
+    {
+      "A": 1.2,
+      "C": 0.5,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9069450262925947,
+        0.9068543363243892
+      ],
+      "d_sigma_d_xi_numeric": -0.45344984102746455,
+      "d_sigma_d_xi_analytic": -0.45344984105855446,
+      "absolute_error": 3.1089908425485646e-11
+    },
+    {
+      "A": 1.5,
+      "C": -0.5,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9068543348357524,
+        0.9069450248040561
+      ],
+      "d_sigma_d_xi_numeric": 0.45344984151873824,
+      "d_sigma_d_xi_analytic": 0.45344984105855446,
+      "absolute_error": 4.601837799711461e-10
+    },
+    {
+      "A": 1.5,
+      "C": 0.0,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9068996798199046,
+        0.906899679819904
+      ],
+      "d_sigma_d_xi_numeric": -2.7755575615628914e-12,
+      "d_sigma_d_xi_analytic": -0.0,
+      "absolute_error": 2.7755575615628914e-12
+    },
+    {
+      "A": 1.5,
+      "C": 0.5,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9069450248040566,
+        0.9068543348357528
+      ],
+      "d_sigma_d_xi_numeric": -0.45344984151873824,
+      "d_sigma_d_xi_analytic": -0.45344984105855446,
+      "absolute_error": 4.601837799711461e-10
+    },
+    {
+      "A": 1.8,
+      "C": -0.5,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9068543330163064,
+        0.9069450229847305
+      ],
+      "d_sigma_d_xi_numeric": 0.4534498421204791,
+      "d_sigma_d_xi_analytic": 0.45344984105855446,
+      "absolute_error": 1.061924659317981e-09
+    },
+    {
+      "A": 1.8,
+      "C": 0.0,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9068996780005179,
+        0.9068996780005181
+      ],
+      "d_sigma_d_xi_numeric": 1.1102230246251565e-12,
+      "d_sigma_d_xi_analytic": -0.0,
+      "absolute_error": 1.1102230246251565e-12
+    },
+    {
+      "A": 1.8,
+      "C": 0.5,
+      "xi_plus_minus": 0.0001,
+      "rms_plus_minus": [
+        0.9069450229847307,
+        0.9068543330163068
+      ],
+      "d_sigma_d_xi_numeric": -0.4534498421193689,
+      "d_sigma_d_xi_analytic": -0.45344984105855446,
+      "absolute_error": 1.0608144362933558e-09
+    }
+  ],
+  "short_distance_analytic": "d(sigma^2)/dxi at xi=0 = -2*C*sigma0^2; d sigma/dxi = -C*sigma0",
+  "N1_with_and_without_chirp": [
+    {
+      "params": [
+        1.0,
+        0.0,
+        0.5
+      ],
+      "rms": 0.9068996821984934,
+      "rms_relative_change_from_input": 8.973910503584648e-11
+    },
+    {
+      "params": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "rms": 0.9068996833765841,
+      "rms_relative_change_from_input": 1.388770209942436e-09
+    },
+    {
+      "params": [
+        1.0,
+        0.0,
+        2.0
+      ],
+      "rms": 0.9068996994343442,
+      "rms_relative_change_from_input": 1.9094984482492805e-08
+    },
+    {
+      "params": [
+        1.0,
+        0.0,
+        4.0
+      ],
+      "rms": 0.9068998511209043,
+      "rms_relative_change_from_input": 1.8635335163885713e-07
+    },
+    {
+      "params": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "rms": 0.6859044432381592,
+      "rms_relative_change_from_input": -0.2436821218892128
+    },
+    {
+      "params": [
+        1.0,
+        0.5,
+        1.0
+      ],
+      "rms": 0.5231498992228142,
+      "rms_relative_change_from_input": -0.423144687842928
+    },
+    {
+      "params": [
+        1.0,
+        0.5,
+        2.0
+      ],
+      "rms": 0.7038617976992472,
+      "rms_relative_change_from_input": -0.22388130508975446
+    },
+    {
+      "params": [
+        1.0,
+        0.5,
+        4.0
+      ],
+      "rms": 1.5557623893949806,
+      "rms_relative_change_from_input": 0.7154735193678052
+    }
+  ],
+  "pure_dispersion_counterexample": [
+    {
+      "C": 0.0,
+      "xi": 4.0,
+      "rms_fft": 2.4810885447214925,
+      "rms_analytic": 2.4810885447233533,
+      "absolute_error": 1.8607337892717624e-12
+    },
+    {
+      "C": 0.25,
+      "xi": 4.0,
+      "rms_fft": 2.309401076756504,
+      "rms_analytic": 2.309401076758503,
+      "absolute_error": 1.998845533535132e-12
+    },
+    {
+      "C": 0.5,
+      "xi": 4.0,
+      "rms_fft": 2.4810885447214925,
+      "rms_analytic": 2.4810885447233533,
+      "absolute_error": 1.8607337892717624e-12
+    }
+  ],
+  "pure_dispersion_formula": "sigma^2=sigma0^2*(1-C*xi)^2+xi^2/3; fixed xi optimum C=1/xi",
+  "limits": [
+    "Local derivatives use fixed xi, not reoptimization at every C.",
+    "The original finite-domain optimization is unchanged.",
+    "Negative propagation is used only for a centered derivative in this reversible mathematical model.",
+    "The pure dispersion check deliberately removes the Kerr term and only refutes a universal sign-only claim."
+  ]
+}
